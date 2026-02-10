@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YaoTransport.Api", "YaoTransport.Api\YaoTransport.Api.csproj", "{4F2887E5-6AE3-F5C2-E485-5DED46316CA7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "YaoTransport.Api (1)", "YaoTransport.Api (1)", "{77BAF45D-2AD5-DA6F-C521-B582244939A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YaoTransport.Api", "YaoTransport.Api\YaoTransport.Api\YaoTransport.Api.csproj", "{CE8F93C1-A015-39E0-651A-0D7841EA03E1}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "YaoTransport.Api (1)", "YaoTransport.Api (1)", "{26DCF605-10CF-6A05-3ECE-A8F02C9657E5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "YaoTransport", "YaoTransport", "{0D0BAEBE-E961-B63A-E22E-89875A81DCAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YaoTransport.Api", "YaoTransport.Api\YaoTransport.Api\YaoTransport\YaoTransport.Api\YaoTransport.Api.csproj", "{94C45C3E-4E6C-51A6-6305-5C4BD71236E8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4F2887E5-6AE3-F5C2-E485-5DED46316CA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F2887E5-6AE3-F5C2-E485-5DED46316CA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F2887E5-6AE3-F5C2-E485-5DED46316CA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F2887E5-6AE3-F5C2-E485-5DED46316CA7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CE8F93C1-A015-39E0-651A-0D7841EA03E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE8F93C1-A015-39E0-651A-0D7841EA03E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE8F93C1-A015-39E0-651A-0D7841EA03E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE8F93C1-A015-39E0-651A-0D7841EA03E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{94C45C3E-4E6C-51A6-6305-5C4BD71236E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{94C45C3E-4E6C-51A6-6305-5C4BD71236E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{94C45C3E-4E6C-51A6-6305-5C4BD71236E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{94C45C3E-4E6C-51A6-6305-5C4BD71236E8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CE8F93C1-A015-39E0-651A-0D7841EA03E1} = {77BAF45D-2AD5-DA6F-C521-B582244939A3}
+		{26DCF605-10CF-6A05-3ECE-A8F02C9657E5} = {77BAF45D-2AD5-DA6F-C521-B582244939A3}
+		{0D0BAEBE-E961-B63A-E22E-89875A81DCAF} = {26DCF605-10CF-6A05-3ECE-A8F02C9657E5}
+		{94C45C3E-4E6C-51A6-6305-5C4BD71236E8} = {0D0BAEBE-E961-B63A-E22E-89875A81DCAF}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3E5FD7AC-A872-4F8D-87A7-2018EA1AFEB5}
+	EndGlobalSection
+EndGlobal

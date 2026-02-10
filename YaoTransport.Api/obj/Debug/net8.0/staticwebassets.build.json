@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "TnAG6tp+B9WX7sRcmH5ych5ok84XDiq83WNLXwCEGHU=",
+  "Source": "YaoTransport.Api",
+  "BasePath": "_content/YaoTransport.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,6 @@
+@YaoTransport.Api_HostAddress = http://localhost:5220
+
+GET {{YaoTransport.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
